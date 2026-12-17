@@ -1,1 +1,1 @@
-# smartbook-store-qa
+# SmartBook Store Version 1.0
