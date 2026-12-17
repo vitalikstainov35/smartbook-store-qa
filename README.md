@@ -1,1 +1,1 @@
-# SmartBook Store Version 1.0
+# SmartBook Store Version 2.0
